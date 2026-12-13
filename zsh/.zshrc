@@ -132,3 +132,11 @@ fastfetch() {
     command fastfetch "$@"
   fi
 }
+
+# Kitty Kittens Essenciais
+if [[ "$TERM" == "xterm-kitty" ]]; then
+  alias ssh="kitten ssh"
+  alias icat="kitten icat"
+  alias kdiff="kitten diff"
+  alias ktransfer="kitten transfer"
+fi
